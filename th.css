@@ -1,0 +1,11 @@
+.all{
+    height: 100vh;
+    background-image: linear-gradient(#f7f0f0 ,#f2b40b,#25671e );
+}
+*{
+    direction: rtl;
+ }
+ ::selection{
+    color: #f2b40b  ;
+    background-color: #25671e;
+ }

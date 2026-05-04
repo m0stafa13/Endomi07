@@ -1,0 +1,249 @@
+
+.sec-container {
+  width: 80%;
+  margin: auto;
+}
+.homeFont{ font-family: "Playwrite NZ Guides", cursive;
+  font-size: 70px;
+}
+::selection {
+  color: #25671e;
+  background-color: #f2b40b;
+}
+/* main font  */
+.title-font {
+  font-family: "Caveat", cursive;
+}
+.section-font {
+  font-family: "Exo", sans-serif;
+}
+/* main colors */
+.main-color {
+  background-color: #48a1112b;
+}
+.nav-color {
+  background-color: #25671e;
+}
+.yel-bg {
+  background-color: #f2b40b;
+}
+.gr-bg {
+  background-color: #25671ee5;
+}
+.sec1-color {
+  background-color: #f7f0f0 !important;
+}
+.yel-color {
+  color: #f2b50b;
+}
+.gre-color {
+  color: #2f650d !important;
+}
+.why-color {
+  color: #f7f0f0 !important;
+}
+.links li a {
+  transition: all 0.2s;
+}
+.links li a:hover {
+  color: #f2b50b !important;
+}
+.active {
+  color: #f2b50b !important;
+
+  border-radius: 10px;
+  transition: all 0.3s;
+  overflow: hidden;
+}
+
+/* nav bar */
+img {
+  width: 100%;
+}
+.nav-img {
+  width: 90px;
+  transform: scale(1.2);
+  transition: all 0.3s;
+}
+.nav-img:hover {
+  transform: scale(1.4);
+}
+.logo-img {
+  width: 15%;
+}
+.main-logo h1 {
+  transition: all 0.3s;
+}
+.main-logo h1:hover {
+  color: #f7f0f0;
+}
+.bolder {
+  font-size: 40px;
+  font-weight: 900;
+}
+/* home */
+.home {
+background-color: #093C5D;
+
+  height: 90vh;
+ 
+}
+.home-bold {
+  font-size: 90px;
+  font-weight: 900;
+}
+
+.home-icon {
+  background-color: #f2b40bb0;
+  border: solid 2px green;
+  height: 60px;
+  width: 60px;
+  color: white;
+  transition: all 0.3s;
+}
+.home-icon:hover {
+  background-color: #25671e94;
+}
+
+/* Gallery image */
+
+.call-img:hover {
+  transform: scale(1.2);
+ 
+}.call-img2:hover {
+  transform: scale(1.2);filter: blur(5px);
+ 
+}
+.call-img2 {
+  transition: all 0.3s;
+}
+.call-img {
+  transition: all 0.3s;
+}
+
+.sec-name{
+  background-color: #f2b40b;
+}
+.sec-color{
+    color: #25671e;
+}
+
+
+
+
+/* call */
+
+.call-img:hover {
+  transform: scale(1.2);
+ 
+}.call-img2:hover {
+  transform: scale(1.2);filter: blur(5px);
+ 
+}
+.call-img2 {
+  transition: all 0.3s;
+}
+.call-img {
+  transition: all 0.3s;
+}
+
+/* footer */
+.icon {
+  width: 30px !important;
+  height: 30px !important;
+
+  transition: all 0.3s;
+}
+.icon1 {
+  background-color: #007ebb !important;
+  transition: all 0.3s;
+}
+.icon1:hover {
+  background-color: #007dbb77 !important;
+}
+.icon1:hover a {
+  color: #007ebb !important;
+}
+
+.icon2 {
+  transition: all 0.3s;
+}
+.icon2:hover {
+  background-color: green !important;
+}
+.icon2:hover a {
+  color: #f2b40b !important;
+}
+
+.icon3 {
+  background-color: #005fd5 !important;
+  transition: all 0.3s;
+}
+.icon3:hover {
+  background-color: #0060d561 !important;
+}
+.icon3:hover a {
+  color: #005fd5 !important;
+}
+
+.icon4 {
+  background-color: #ff1008 !important;
+  transition: all 0.3s;
+}
+.icon4:hover {
+  background-color: #ff100869 !important;
+}
+.icon4:hover a {
+  color: #ff1008 !important;
+}
+
+.icon5 {
+  background-color: #5e69f4 !important;
+  transition: all 0.3s;
+}
+.icon5:hover {
+  background-color: #5e68f486 !important;
+}
+.icon5:hover a {
+  color: #5e69f4 !important;
+}
+a {
+  transition: color 0.3s;
+}
+
+.arrow {
+  bottom: 10px;
+  right: 20px;
+  width: 40px;
+  height: 40px;
+}
+
+
+
+
+
+@media (min-width: 768px) {
+  .main-logo {
+    width: 50% !important;
+    margin-right: auto !important    ;
+  }
+  .links {
+    width: 70%;
+  }
+
+}
+@media (max-width: 576px) {
+  .sec-container {
+    width: 95%;
+    margin: auto;
+  }
+  .about-img {
+    width: 90% !important;
+  }
+   .tt{
+  font-size: 30px;
+  } 
+  .pp{
+font-size:16px !important;
+  }
+}
